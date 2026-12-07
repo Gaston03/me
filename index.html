@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gaston Pascal Tonguino · Software Engineer</title>
+    <meta
+      name="description"
+      content="Software engineer from Conakry, Guinea. Full-stack, mobile and cloud-native systems: national health records, municipal tax collection, savings circles. Passionate about AI agents and LLM-powered products."
+    />
+    <meta name="theme-color" content="#1C1411" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Gaston Pascal Tonguino · Software Engineer" />
+    <meta
+      property="og:description"
+      content="Full-stack, mobile and cloud systems for clinics, town halls and pockets across Guinea."
+    />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap"
+    />
+    <script>
+      // Set the page language before first paint, matching src/i18n/context.ts
+      try {
+        var saved = localStorage.getItem('lang')
+        var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language]
+        var lang = saved === 'en' || saved === 'fr' ? saved : 'en'
+        if (!saved) {
+          for (var i = 0; i < list.length; i++) {
+            var c = String(list[i] || '').toLowerCase().slice(0, 2)
+            if (c === 'fr' || c === 'en') { lang = c; break }
+          }
+        }
+        document.documentElement.lang = lang
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
