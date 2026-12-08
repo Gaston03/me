@@ -3,5 +3,13 @@
   "framework": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "pgastong-dev.vercel.app" }],
+      "destination": "https://gaston.tonguino.com/",
+      "permanent": true
+    }
+  ]
 }
