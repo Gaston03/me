@@ -14,9 +14,15 @@ function frenchSpacing<T>(value: T): T {
 
 export const fr: Content = frenchSpacing<Content>({
   meta: {
-    title: 'Gaston Pascal Tonguino · Ingénieur logiciel',
+    title: 'Gaston Pascal Tonguino · Ingénieur logiciel à Conakry, Guinée',
     description:
-      'Ingénieur logiciel basé à Conakry, en Guinée. Systèmes full-stack, mobiles et cloud : dossiers de santé nationaux, collecte des taxes communales, tontines. Passionné par les agents IA et les produits propulsés par les LLM.',
+      'Gaston Pascal Tonguino, ingénieur logiciel à Conakry, en Guinée. Plateformes full-stack, mobiles et cloud pour la santé, les finances publiques et la fintech. Spring Boot, React, agents IA.',
+  },
+  seo: {
+    jobTitle: 'Ingénieur logiciel',
+    ogLocale: 'fr_FR',
+    ogImageAlt: 'Gaston Pascal Tonguino, ingénieur logiciel à Conakry, en Guinée',
+    skipLink: 'Aller au contenu',
   },
   topbar: { issue: 'Portfolio · Numéro 26', edition: 'Conakry · Hiver 2026', switchTo: 'Read in English' },
   nav: { stories: 'Récits', dispatches: 'Dépêches', index: 'Index', letters: 'Courrier' },
@@ -173,6 +179,7 @@ export const fr: Content = frenchSpacing<Content>({
     ],
   },
   letters: {
+    heading: 'Contact',
     label: 'Courrier des lecteurs',
     call: 'Appeler',
     whatsapp: 'WhatsApp',

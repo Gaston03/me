@@ -171,25 +171,36 @@ ul {
 }
 
 .lang__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   min-width: 44px;
   min-height: 36px;
   padding: 0 10px;
-  border: 0;
-  background: transparent;
   color: var(--ink);
-  font: inherit;
-  letter-spacing: inherit;
-  cursor: pointer;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.lang__btn[aria-pressed='true'] {
+.lang__btn[aria-current='page'] {
   background: var(--ink);
   color: var(--bg);
 }
 
-.lang__btn[aria-pressed='false']:hover {
-  color: var(--sun-text);
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -100px;
+  z-index: 10;
+  padding: 12px 18px;
+  background: var(--ink);
+  color: var(--bg);
+  font-weight: 600;
+  border-radius: 999px;
+}
+
+.skip-link:focus {
+  top: 16px;
+  color: var(--bg);
 }
 
 .hero__body {

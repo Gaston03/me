@@ -1,29 +1,16 @@
-import { useEffect, useState, type ReactNode } from 'react'
+import { useEffect, type ReactNode } from 'react'
 import type { Lang } from '../content/types'
-import { en } from '../content/en'
-import { fr } from '../content/fr'
-import { LangContext, STORAGE_KEY, detectLang } from './context'
+import { LangContext } from './context'
+import { dictionaries } from './dictionaries'
 
-const dictionaries = { en, fr }
-
-export function LangProvider({ children }: { children: ReactNode }) {
-  const [lang, setLangState] = useState<Lang>(detectLang)
+export function LangProvider({ lang, children }: { lang: Lang; children: ReactNode }) {
   const t = dictionaries[lang]
 
+  // The prerendered pages already carry the right <html lang> and <title>; this keeps dev in step.
   useEffect(() => {
     document.documentElement.lang = lang
     document.title = t.meta.title
-    document.querySelector('meta[name="description"]')?.setAttribute('content', t.meta.description)
   }, [lang, t])
 
-  const setLang = (next: Lang) => {
-    setLangState(next)
-    try {
-      localStorage.setItem(STORAGE_KEY, next)
-    } catch {
-      // storage unavailable: the choice lasts for this visit only
-    }
-  }
-
-  return <LangContext.Provider value={{ lang, t, setLang }}>{children}</LangContext.Provider>
+  return <LangContext.Provider value={{ lang, t }}>{children}</LangContext.Provider>
 }

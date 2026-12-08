@@ -6,7 +6,10 @@ export function Letters() {
   const l = t.letters
 
   return (
-    <footer className="wrap letters" id="letters">
+    <footer className="wrap letters" id="letters" aria-labelledby="letters-heading">
+      <h2 id="letters-heading" className="sr-only">
+        {l.heading}
+      </h2>
       <div className="letters__main">
         <p className="eyebrow letters__label">{l.label}</p>
         <div className="letters__content">

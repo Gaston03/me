@@ -29,6 +29,7 @@ export interface IndexGroup {
 
 export interface Content {
   meta: { title: string; description: string }
+  seo: { jobTitle: string; ogLocale: string; ogImageAlt: string; skipLink: string }
   topbar: { issue: string; edition: string; switchTo: string }
   nav: { stories: string; dispatches: string; index: string; letters: string }
   hero: {
@@ -51,6 +52,7 @@ export interface Content {
   }
   index: { title: string; groups: IndexGroup[] }
   letters: {
+    heading: string
     label: string
     call: string
     whatsapp: string

@@ -2,9 +2,15 @@ import type { Content } from './types'
 
 export const en: Content = {
   meta: {
-    title: 'Gaston Pascal Tonguino · Software Engineer',
+    title: 'Gaston Pascal Tonguino · Software Engineer in Conakry, Guinea',
     description:
-      'Software engineer from Conakry, Guinea. Full-stack, mobile and cloud-native systems: national health records, municipal tax collection, savings circles. Passionate about AI agents and LLM-powered products.',
+      'Gaston Pascal Tonguino, software engineer in Conakry, Guinea. Full-stack, mobile and cloud platforms for health, public finance and fintech. Spring Boot, React, AI agents.',
+  },
+  seo: {
+    jobTitle: 'Software Engineer',
+    ogLocale: 'en_US',
+    ogImageAlt: 'Gaston Pascal Tonguino, Software Engineer in Conakry, Guinea',
+    skipLink: 'Skip to content',
   },
   topbar: { issue: 'Portfolio · Issue Nº 26', edition: 'Conakry · Winter 2026', switchTo: 'Lire en français' },
   nav: { stories: 'Stories', dispatches: 'Dispatches', index: 'Index', letters: 'Letters' },
@@ -161,6 +167,7 @@ export const en: Content = {
     ],
   },
   letters: {
+    heading: 'Contact',
     label: 'Letters to the editor',
     call: 'Call',
     whatsapp: 'WhatsApp',

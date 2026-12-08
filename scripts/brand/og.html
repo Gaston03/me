@@ -1,0 +1,43 @@
+<!doctype html>
+<!-- Social preview card, 1200×630. ?lang=fr for the French version. -->
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=DM+Mono:wght@400;500&display=block" rel="stylesheet">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: #1C1411; color: #F1E7D6; }
+  .card { box-sizing: border-box; width: 1200px; height: 630px; padding: 72px 80px; display: flex; align-items: center; gap: 72px; }
+  svg { width: 300px; height: 300px; flex: none; }
+  .kicker { margin: 0 0 20px; font: 500 20px 'DM Mono', monospace; letter-spacing: 0.12em; text-transform: uppercase; color: #F07B47; }
+  h1 { margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-style: italic; font-size: 92px; line-height: 0.92; letter-spacing: -0.03em; }
+  h1 b { display: block; font-style: normal; font-weight: 600; }
+  .role { margin: 28px 0 0; font: 400 30px Fraunces, Georgia, serif; color: #DDD1BE; }
+  .tags { margin: 18px 0 0; font: 400 19px 'DM Mono', monospace; color: #B8A994; letter-spacing: 0.04em; }
+</style>
+</head>
+<body>
+<div class="card">
+  <svg viewBox="0 0 100 100">
+    <g transform="rotate(-20 50 50)">
+      <ellipse cx="50" cy="50" rx="40" ry="16" fill="none" stroke="#F1E7D6" stroke-width="3"/>
+      <circle cx="50" cy="50" r="19" fill="#E2622F"/>
+      <path d="M10 50 A40 16 0 0 0 90 50" fill="none" stroke="#1C1411" stroke-width="9"/>
+      <path d="M10 50 A40 16 0 0 0 90 50" fill="none" stroke="#F1E7D6" stroke-width="3"/>
+      <circle cx="84.6" cy="58" r="5.5" fill="#F1E7D6" stroke="#1C1411" stroke-width="2.5"/>
+    </g>
+  </svg>
+  <div>
+    <p class="kicker" id="kicker">Portfolio</p>
+    <h1>Gaston Pascal <b>Tonguino</b></h1>
+    <p class="role" id="role">Software Engineer · Conakry, Guinea</p>
+    <p class="tags">Full-stack · Mobile · Cloud · AI</p>
+  </div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get('lang') === 'fr') {
+    document.documentElement.lang = 'fr'
+    document.getElementById('role').textContent = 'Ingénieur logiciel · Conakry, Guinée'
+  }
+</script>
+</body>
+</html>
