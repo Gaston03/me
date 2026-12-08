@@ -26,6 +26,7 @@ export const fr: Content = frenchSpacing<Content>({
   },
   topbar: { issue: 'Portfolio · Numéro 26', edition: 'Conakry · Hiver 2026', switchTo: 'Read in English' },
   nav: { stories: 'Récits', dispatches: 'Dépêches', index: 'Index', letters: 'Courrier' },
+  menu: { open: 'Ouvrir le menu', close: 'Fermer le menu', hint: 'Quatre sections en orbite · touchez-en une pour y aller' },
   hero: {
     kicker: 'Le numéro ingénieur logiciel',
     firstNames: 'Gaston Pascal',

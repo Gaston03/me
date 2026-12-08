@@ -14,6 +14,7 @@ export const en: Content = {
   },
   topbar: { issue: 'Portfolio · Issue Nº 26', edition: 'Conakry · Winter 2026', switchTo: 'Lire en français' },
   nav: { stories: 'Stories', dispatches: 'Dispatches', index: 'Index', letters: 'Letters' },
+  menu: { open: 'Open menu', close: 'Close menu', hint: 'Four sections in orbit · tap one to land' },
   hero: {
     kicker: 'The software engineer issue',
     firstNames: 'Gaston Pascal',

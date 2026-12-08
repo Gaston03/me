@@ -2,6 +2,8 @@ import { HarmattanCanvas } from '../canvas/HarmattanCanvas'
 import { contact } from '../content/contact'
 import { useLang } from '../i18n/context'
 import { LangSwitch } from './LangSwitch'
+import { OrbitMark } from './OrbitMark'
+import { OrbitMenu } from './OrbitMenu'
 
 export function Hero() {
   const { t } = useLang()
@@ -11,7 +13,13 @@ export function Hero() {
       <HarmattanCanvas />
       <div className="wrap hero__bar">
         <div className="topbar">
-          <span>{t.topbar.issue}</span>
+          <span className="topbar__issue">{t.topbar.issue}</span>
+          <a className="topbar__brand" href="#top">
+            <OrbitMark size={30} />
+            <span>
+              G. P. <strong>{t.hero.lastName}</strong>
+            </span>
+          </a>
           <nav className="topbar__nav" aria-label="Sections">
             <a href="#stories">{t.nav.stories}</a>
             <a href="#dispatches">{t.nav.dispatches}</a>
@@ -22,6 +30,7 @@ export function Hero() {
             <span className="topbar__edition">{t.topbar.edition}</span>
             <LangSwitch />
           </div>
+          <OrbitMenu />
         </div>
       </div>
       <div className="wrap hero__body">

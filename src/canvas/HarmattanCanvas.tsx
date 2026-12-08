@@ -51,7 +51,10 @@ export function HarmattanCanvas({ sun = '#E2622F' }: { sun?: string }) {
       const r = Math.min(w, h) * 0.2
       ctx.fillStyle = sun
       ctx.beginPath()
-      ctx.arc(w * 0.8, h * 0.27, r, 0, Math.PI * 2)
+      // Keep the sun clear of the header (a fixed 64px bar on phones, about 80px otherwise).
+      const narrow = w <= 640
+      const cy = Math.max(h * 0.27, (narrow ? 64 : 80) + r + 32)
+      ctx.arc(w * (narrow ? 0.74 : 0.8), cy, r, 0, Math.PI * 2)
       ctx.fill()
 
       ctx.strokeStyle = DUST

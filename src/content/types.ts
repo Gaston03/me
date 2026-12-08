@@ -32,6 +32,7 @@ export interface Content {
   seo: { jobTitle: string; ogLocale: string; ogImageAlt: string; skipLink: string }
   topbar: { issue: string; edition: string; switchTo: string }
   nav: { stories: string; dispatches: string; index: string; letters: string }
+  menu: { open: string; close: string; hint: string }
   hero: {
     kicker: string
     firstNames: string
