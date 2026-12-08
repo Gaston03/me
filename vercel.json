@@ -6,7 +6,7 @@
   "trailingSlash": true,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "pgastong-dev.vercel.app" }],
       "destination": "https://gaston.tonguino.com/",
       "permanent": true
